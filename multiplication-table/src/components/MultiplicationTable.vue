@@ -4,7 +4,7 @@
 import {ref} from "vue";
 
 const name = ref('Justin')
-const numORows = ref(10)
+const numOfRows = ref(10)
 const numOfCols = ref(10)
 </script>
 
@@ -12,41 +12,38 @@ const numOfCols = ref(10)
 <template>
   <section class="container">
 
-  <h1>My multiplication table playground</h1>
+    <h1>My multiplication table playground</h1>
 
-  <h2 v-if="name">Welcome {{ name }}!</h2>
-  <h2 v-else>Please tell us your name</h2>
+    <h2 v-if="name">Welcome {{ name }}!</h2>
+    <h2 v-else>Please tell us your name</h2>
 
-  <div class="input">
-  Name: <input type="text" v-model="name"/>
+    <div class="inputs">
+      <label>
+        Name:
+        <input type="text" v-model="name"/>
+      </label>
 
+      <label>
+        How many rows do you want?
+        <input type="number" v-model.number="numOfRows"/>
+      </label>
 
-  How many rows do you want?
-  <input type="number" v-model.number="numORows"/>
-
-
-
-  How many columns do you want?
-  <input type="number" v-model.number="numOfCols"/>
+      <label>
+        How many columns do you want?
+        <input type="number" v-model.number="numOfCols"/>
+      </label>
     </div>
 
 
-  <table>
+    <table>
+      <tr v-for="row in numOfRows">
+        <td v-for="col in numOfCols">
+          {{ row * col }}
+        </td>
+      </tr>
+    </table>
 
-    <tr v-for="row in numORows">
-
-      <td v-for="col in numOfCols">
-
-
-        {{ row * col }}
-
-
-
-      </td>
-</section>
-    </tr>
-
-  </table>
+  </section>
 
 </template>
 
@@ -54,17 +51,35 @@ const numOfCols = ref(10)
 <style scoped>
 section.container {
   border: 10px solid black;
-}
-
-div.inputs {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  gap: 20px;
+
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+  }
+
+  div.inputs {
+    border: 2px solid red;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    label {
+      display: flex;
+      justify-content: space-between;
+      border: 1px solid black;
+      width: 100%;
+    }
+  }
 }
+
 
 table {
   border: 4px solid black;
+
   tr {
     td {
       border: 1px dotted red;
