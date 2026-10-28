@@ -3,6 +3,7 @@
 
 import {ref} from "vue";
 import InputField from "./InputField.vue";
+import LovelyFrame from "./LovelyFrame.vue";
 
 const name = ref('Justin')
 const numOfRows = ref(10)
@@ -22,41 +23,45 @@ const showTheMath = ref(false)
 
     <div class="inputs">
 
-      <input-field label-text="What's your name?"/>
-      <input-field label-text="How many rows do you want"/>
-      <input-field label-text="Which row to highlight?"/>
+      <input-field
+          label-text="What's your name?"
+          v-model="name" />
 
+      <input-field
+          label-text="How many rows do you want?"
+          input-type="number"
+          min="10"
+          v-model="numOfRows"/>
 
-      <label>
-        Name:
-        <input type="text" v-model="name"/>
-      </label>
+      <input-field
+          label-text="Which row to highlight?"
+          input-type="number"
+          min="1"
+          :max="numOfRows"
+          v-model="rowToHighlight" />
 
-      <label>
-        <strong>How many rows do you want? </strong>
-        <input type="number" v-model.number="numOfRows"/>
-      </label>
+      <input-field
+          label-text="How many columns do you want?"
+          input-type="number"
+          min="5"
+          v-model="numOfCols"/>
 
-      <label>
-        Which row to highlight?
-        <input type="number" v-model.number="rowToHighlight"/>
-      </label>
+      <input-field
+          label-text="Which column should we highlight?"
+          input-type="number"
+          min="1"
+          :max="numOfCols"
+          v-model="columnToHighlight"/>
 
-      <label>
-        How many columns do you want?
-        <input type="number" v-model.number="numOfCols"/>
-      </label>
+      <input-field
+        label-text="Show the math?"
+        input-type="checkbox"
+        v-model="showTheMath"/>
 
-      <label>
-        Which column should we highlight?
-        <input type="number" v-model.number="columnToHighlight"/>
-      </label>
-
-      <label>
-        Show me the math?
-        <input type="checkbox" v-model.number="showTheMath"/>
-      </label>
     </div>
+
+
+    <lovely-frame>Hello World</lovely-frame>
 
 
     <table>

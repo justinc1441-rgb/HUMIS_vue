@@ -3,14 +3,33 @@ const props = defineProps({
   labelText: {
     type: String,
     required: true,
+  },
+  inputType: {
+    type: String,
+    required: false,
+    default: 'text',
+  },
+  min: {
+    type: String,
+    required: false,
+  },
+  max: {
+    type: String,
+    required: false,
   }
 })
+
+const model = defineModel()
 </script>
 
 <template>
 <section class="input-field">
   <strong>{{ props.labelText }}</strong>
-  <div>the input itself</div>
+  <input :type="props.inputType"
+         v-model = "model"
+          :min="props.min"
+          :max="props.max"
+  />
 </section>
 </template>
 
@@ -20,6 +39,7 @@ section.input-field {
   gap: 20px;
   justify-content: space-between;
   width: 100%;
+  flex-direction: column;
 
   div {
     border: 1px solid black;
