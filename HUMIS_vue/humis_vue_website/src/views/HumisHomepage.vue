@@ -2,6 +2,7 @@
 
 import BottomNav from "@/components/BottomNav.vue";
 import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>
@@ -13,7 +14,7 @@ import TopNav from "@/components/TopNav.vue";
     </header>
 
     <section class="middle">
-      
+
       <TopNav/>
 
       <nav class="drop-down-menu">
@@ -33,16 +34,9 @@ import TopNav from "@/components/TopNav.vue";
 
       <div class="green-box">
         <aside class="left-side">
-          <nav class="left-nav">
-            <a href="about-us.html">About us</a>
-            <a href="Faculty-and-staff.html">Faculty &amp; staff</a>
-            <a href="#">Undergraduate students</a>
-            <a href="#">Graduate students</a>
-            <a href="#">Courses &amp; syllabi</a>
-            <a href="#">News &amp; announcements</a>
-            <a href="#">Friends &amp; alumni</a>
-            <a href="contact-us.html">Contact us</a>
-          </nav>
+
+          <LeftNav/>
+
         </aside>
 
         <main>
@@ -158,23 +152,6 @@ div.container { /* Container div*/
             display: block;
             float: left;
             width: 33%;
-
-            nav {
-              a {
-                display: block;
-                text-transform: uppercase;
-                font-size: 11px;
-                color: var(--black);
-                border-bottom: 2px solid #505A2F;
-                text-decoration: none;
-                padding: 10px 0 10px 10px;
-
-                &:hover {
-                  background-color: #505A2F;
-                  color: #fff;
-                }
-              }
-            }
           }
         }
 
