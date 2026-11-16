@@ -111,6 +111,10 @@ div.container { /* Container div*/
     aside {
       &.left-side {
         display: none;
+
+        nav {
+          /* nav styles here*/
+        }
       }
     }
 
@@ -135,7 +139,6 @@ div.container { /* Container div*/
   /* Tablet and up overrides */
   @media screen and (width >= 600px) {
     /* A breakpoint */
-
     section.middle {
       > nav { /* nav child*/
 
@@ -159,7 +162,6 @@ div.container { /* Container div*/
           float: right;
           width: 60%;
         }
-
       }
     }
   }

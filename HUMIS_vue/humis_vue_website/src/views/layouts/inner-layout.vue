@@ -62,6 +62,7 @@ import LeftNav from "@/components/LeftNav.vue";
     </footer>
 
   </section>
+
 </template>
 
 <style scoped>
@@ -69,7 +70,6 @@ section.container {
   background-color: white;
   display: flex;
   flex-direction: column;
-  /*min-height: 70vh;*/
   justify-content: space-between;
   max-width: 780px;
 
@@ -112,44 +112,8 @@ section.container {
         }
       }
 
-
       main {
         padding: 30px;
-      }
-
-      .directory-nav {
-        display: flex;
-        gap: 8px;
-        font-size: 11px;
-        text-transform: uppercase;
-        margin-bottom: 8px;
-      }
-      a {
-        color: var(--burgundy);
-        border-right: 1px solid black;
-        padding-right: 5px;
-        margin-right: 5px;
-        text-decoration: none;
-      }
-
-      .directory-divider {
-        border: none;
-        border-top: 2px solid var(--black);
-        margin-top: 0;
-        margin-bottom: 20px;
-      }
-
-
-      .contact-item h3 {
-        font-size: 14px;
-        margin: 10px 0 0 2px;
-        color: var(--black);
-      }
-
-      .contact-item p {
-        font-size: 12px;
-        margin: 0 10px 0 2px;
-        color: var(--black);
       }
     }
   }
@@ -161,7 +125,6 @@ section.container {
     padding: 10px;
     font-size: 10px;
   }
-
 
   /* Tablet and up overrides */
   @media screen and (width >= 600px) {
@@ -176,7 +139,6 @@ section.container {
         background-color: var(--grey-light);
         border-right: 2px solid var(--green-light);
         padding-bottom: 20px;
-
 
         div.login-links {
           display: flex;
@@ -199,18 +161,6 @@ section.container {
 
         main {
           min-height: 500px;
-        }
-
-        .contact-item h3 {
-          font-size: 14px;
-          margin: 10px 0 0 2px;
-          color: var(--black);
-        }
-
-        .contact-item p {
-          font-size: 12px;
-          margin: 0 10px 0 2px;
-          color: var(--black);
         }
       }
     }
