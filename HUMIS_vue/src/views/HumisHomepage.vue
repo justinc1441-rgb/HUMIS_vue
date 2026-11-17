@@ -9,8 +9,8 @@ import LeftNav from "@/components/LeftNav.vue";
   <div class="container">
 
     <header>
-      <img src="@/assets/files/historyHome.gif" alt="U of U History Department logo"/>
-      <img src="@/assets/files/histHomepic.jpg" alt="Shelf of books"/>
+      <img src="../assets/files/historyHome.gif" alt="U of U History Department logo"/>
+      <img src="../assets/files/histHomepic.jpg" alt="Shelf of books"/>
     </header>
 
     <section class="middle">
@@ -40,7 +40,7 @@ import LeftNav from "@/components/LeftNav.vue";
         </aside>
 
         <main>
-          <img src="@/assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
+          <img src="../assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
 
           <p> Pre-Columbian and colonial Mexico established a deeply structured society where women managed households
             and family life, yet faced severe legal and social restrictions. In indigenous cultures like the Aztec
