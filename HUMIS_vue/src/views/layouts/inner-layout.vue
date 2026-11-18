@@ -19,7 +19,7 @@ import LeftNav from "@/components/LeftNav.vue";
     <section class="middle">
       <div class="left-side">
 
-        <LeftNav/>
+        <left-nav/>
 
         <div class="login-links">
           <img src="../../assets/files/login-cis.gif" alt="Log into CIS"/>
@@ -35,13 +35,13 @@ import LeftNav from "@/components/LeftNav.vue";
           <label for="major-navigation">
             <select name="major-navigation" id="major-navigation">
               <option value="about-us.html">About us</option>
-              <option value="Faculty-and-staff.html">Faculty &amp; staff</option>
+              <option value="#">Faculty &amp; staff</option>
               <option value="#">Undergraduate students</option>
               <option value="#">Graduate students</option>
               <option value="#">Courses &amp; syllabi</option>
               <option value="#">News &amp; announcements</option>
               <option value="#">Friends &amp; alumni</option>
-              <option value="contact-us.html">Contact us</option>
+              <option value="#">Contact us</option>
             </select>
           </label>
         </nav>
@@ -58,7 +58,7 @@ import LeftNav from "@/components/LeftNav.vue";
     </section>
 
     <footer>
-      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
+      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CIT Y | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
     </footer>
 
   </section>

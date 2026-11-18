@@ -11,10 +11,10 @@ const props = defineProps({
 
   <p class="faculty-contact-card">
     <span class="name">{{ props.theirInfo.fName }} {{ props.theirInfo.lName }}</span>
-    <span class="title"> {{ props.theirInfo.title }}</span>
+    <span class="title">{{ props.theirInfo.title }}</span>
     <span class="address">{{ props.theirInfo.address }}</span>
-    <span class="phone">{{ props.theirInfo.phoneNumber }}</span>
-    <span class="email">{{ props.theirInfo.email }}</span>
+    <a :href="'tel: ' + props.theirInfo.phoneNumber" v-text="props.theirInfo.phoneNumber"/>
+    <a :href="'mailto: ' + props.theirInfo.email" v-text="props.theirInfo.email"/>
   </p>
 
 </template>
@@ -25,8 +25,17 @@ p.faculty-contact-card {
     display: block;
 
     &.name {
-      font-size: 105%;
       font-weight: bold;
+    }
+  }
+
+  a {
+    display: block;
+    color: black;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
     }
   }
 }

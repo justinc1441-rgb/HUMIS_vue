@@ -2,7 +2,6 @@
 
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
-import FacultyContactCard from "@/components/FacultyContactCard.vue";
 import FacultyHeads from "@/components/FacultyHeads.vue";
 </script>
 
@@ -18,12 +17,12 @@ import FacultyHeads from "@/components/FacultyHeads.vue";
       </template>
 
       <template #left-bottom>
-        this should be that list of department heads
+        this should be that list of the department heads
         <faculty-heads/>
       </template>
 
       <template #right-side>
-        This could be all the content for Mr.Basso
+        This could be all the content for Mr. Basso
       </template>
     </two-column-layout>
 

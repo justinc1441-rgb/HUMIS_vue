@@ -1,31 +1,31 @@
 <script setup>
 import FacultyContactCard from "@/components/FacultyContactCard.vue";
 
-const ericH = { /* Javascript object*/
+const ericH = { /* Javascript Object */
   fName: 'Eric',
   lName: 'Hinderaker',
   title: 'Department Chair',
   address: '308 Carlson Hall',
   phoneNumber: '581-5685',
-  email :'ehiinderaker@history.utah.edu'
+  email: 'ehinderaker@history.utah.edu'
 }
 
 const aBiesinger = {
   fName: 'Amanda',
   lName: 'Biesinger',
-  title: 'Undergraduate',
+  title: 'Undergraduate Advisor',
   address: '211 Carlson Hall',
   phoneNumber: '581-6420',
-  email :'amanda.biesinger@utah.edu'
+  email: 'amanda.biesinger@utah.edu',
 }
 
 const rHorn = {
   fName: 'Rebecca',
   lName: 'Horn',
-  title: 'Graduate Director',
+  title: 'Associate Chair',
   address: '211 Carlson Hall',
   phoneNumber: '581-5294',
-  email :'rebecca.horn@history.utah.edu'
+  email: 'rebecca.horn@history.utah.edu',
 }
 
 const lAdams = {
@@ -34,7 +34,7 @@ const lAdams = {
   title: 'Graduate Director',
   address: '211 Carlson Hall',
   phoneNumber: '581-8592',
-  email :'winthrop.adams@utah.edu'
+  email: 'winthrop.adams@utah.edu',
 }
 
 const faculty = [ericH, aBiesinger, rHorn, lAdams]

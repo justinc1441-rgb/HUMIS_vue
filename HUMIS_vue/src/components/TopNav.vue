@@ -6,7 +6,7 @@
   <nav>
     <a href="#">Campus directory</a>
 
-    <a href="#">Department Calendar</a>
+    <a href="#">Department calendar</a>
 
     <router-link :to="{ name: 'contact-us' }">
       Contact Us

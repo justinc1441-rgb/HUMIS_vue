@@ -29,6 +29,7 @@
       <slot name="right-side">
         right side
       </slot>
+
     </section>
 
   </section>
