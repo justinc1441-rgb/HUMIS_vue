@@ -13,6 +13,7 @@
     <router-link :to="{ name: 'faculty-listing'}">Faculty listing</router-link>
 
     <router-link :to="{ name: 'staff-listing'}">Staff listing</router-link>
+
   </div>
 
 </section>
@@ -41,5 +42,4 @@ section.faculty-nav {
     }
   }
 }
-
 </style>

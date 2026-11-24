@@ -10,7 +10,6 @@
   <p>learn more about belinda peters</p>
 
   <p>learn more about paul reeve</p>
-
 </template>
 
 <style scoped>
