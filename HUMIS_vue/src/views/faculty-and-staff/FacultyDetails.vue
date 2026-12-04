@@ -1,27 +1,35 @@
 <script setup>
+import {ref, watch} from "vue";
 import {useRoute} from 'vue-router'
+import newFacultyData from "@/data/new-faculty-data.js";
+
 const route = useRoute()
+const facultyMember = ref(null)
 
-// import {useRouter} from 'vue-router'
-// const router = useRouter ()
+const loadFaculty = async (id) => {
+  facultyMember.value = newFacultyData.find(faculty => faculty.id === Number(id)) ?? null
+}
 
-import newFacultyData from "@/data/new-faculty-data.js"
+console.log('What is the value of facultyMember now? ', facultyMember.value)
 
-const facultyMember = newFacultyData.find(person => person.id == route.params.facultyId)
+watch(
+    () => route.params.facultyId,
+    (id) => loadFaculty(id),
+    {immediate: true}
+)
 </script>
 
-
 <template>
-<div v-if="facultyMember" class="container">
-  <h4 v-text="`${facultyMember.first_name} ${facultyMember.last_name}`"/>
+  <div v-if="facultyMember" class="container">
+    <h4 v-text="`${facultyMember.first_name} ${facultyMember.last_name}`"/>
 
-  <img :src="facultyMember.photo"/>
+    <img :src="facultyMember.photo"/>
 
-  <p v-text="facultyMember.profile"/>
+    <p v-text="facultyMember.profile"/>
 
-</div>
+  </div>
 
-  <p v-else>Sorry, no faculty member found at this id: {{ route.params.facultyid}}</p>
+  <p v-else>Sorry, no faculty member found at this id: {{ route.params.facultyId }}</p>
 
 </template>
 
